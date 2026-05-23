@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: blue;
+    overflow-x: hidden;
+}
+
+form{
+    height:fit-content;
+    width: 80%;
+    background-color: rgba(238, 232, 170);
+    margin: 0 auto;
+    /* padding: 20px; */
+    padding: 30px;
+    font-size: 1.2rem;
+    
+}
+
+
+h1{
+    font-size: 3rem;
+    text-align: center;
+    text-decoration: underline;
+    border-bottom: 3px solid white;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+}
+
+p{
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+
+}
+fieldset{
+    margin-bottom: 50px;
+    padding: 30px;
+    border-radius: 30px;
+}
+legend{
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+tr{
+    height: 40px;
+}
+
+button{
+    padding: 15px 30px;
+    border: none;
+    font-size: 1.2rem;
+    margin-right: 20px;
+    border-radius:12px;
+}
+button.submit{
+    background-color: rgba(126, 254, 5);
+}
+
+button.reset{
+    background-color: rgba(255, 192, 203);
+    
+}
+
+form.form-2{
+    background-color: rgba(255, 239, 213);
+
+}
+form.form-2>fieldset{
+    height: 200px;
+}
+form.form-2>fieldset input{
+    margin:0 40px  30px 0;
+    
+}
+
+input{
+    font-size: 1.2rem;
+    padding: 7px 10px;
+    border-radius: 7px;
+}
+fieldset.gender-fielset{
+    padding-top: 50px;
+}
+fieldset.gender-fielset input{
+    margin: 0 !important;
+    
+}
+fieldset.gender-fielset label{
+    margin-right: 25px;
+}
