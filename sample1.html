@@ -1,2 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Box</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
 
-!
+        .hover-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            max-width: 300px;
+            text-align: center;
+        }
+
+        .hover-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .hover-box h2 {
+            margin: 0 0 15px 0;
+            font-size: 24px;
+            transition: all 0.3s ease;
+        }
+
+        .hover-box p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.6;
+            opacity: 0.7;
+            transition: opacity 0.3s ease;
+        }
+
+        .hover-box:hover p {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="hover-box">
+        <h2>Hover Over Me</h2>
+        <p>This is a nice hover box with smooth animations and beautiful styling</p>
+    </div>
+</body>
+</html>
